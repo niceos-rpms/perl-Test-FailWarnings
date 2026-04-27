@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-FailWarnings"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-FailWarnings",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-FailWarnings"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.008-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "180b160b4c68f1ff30cf7e53ac201d63c539c3b7f9e04712eb59f8225dad9b71"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e06dbfeb5ac408cca1d6de49f5d08d07edd701afd89ffe1a4a9584a1d9015063"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-FailWarnings@0.008-1",
+      "type": "library",
+      "version": "0.008-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "da34ef9029f6849d6026201d49127d054ee6ac4b979c82210315f5721964a96f"
+        }
+      ],
+      "name": "Test-FailWarnings-0.008.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Test-FailWarnings-0.008.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-FailWarnings-0.008.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-FailWarnings"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-FailWarnings",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-FailWarnings"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.008-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "180b160b4c68f1ff30cf7e53ac201d63c539c3b7f9e04712eb59f8225dad9b71"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e06dbfeb5ac408cca1d6de49f5d08d07edd701afd89ffe1a4a9584a1d9015063"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-FailWarnings@0.008-1",
+      "type": "library",
+      "version": "0.008-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

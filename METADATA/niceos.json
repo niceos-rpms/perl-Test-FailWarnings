@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-failwarnings:perl-test-failwarnings:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Capture::Tiny) >= 0.12",
+      "perl(Carp)",
+      "perl(Cwd)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Spec)",
+      "perl(File::Spec::Functions)",
+      "perl(File::Temp)",
+      "perl(IO::Handle)",
+      "perl(IPC::Open3)",
+      "perl(List::Util)",
+      "perl(Test::More) >= 0.86",
+      "perl(blib)",
+      "perl(constant)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Test::More) >= 0.86"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-FailWarnings@0.008-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e06dbfeb5ac408cca1d6de49f5d08d07edd701afd89ffe1a4a9584a1d9015063",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-FailWarnings",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-FailWarnings.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-FailWarnings-0.008.tar.gz",
+        "gost12": "2c963c6599e0fc6dd48a9572b81cb45942312440a177bc59017705bc5530d874",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-FailWarnings-0.008.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Test-FailWarnings-0.008.tar.gz",
+        "sha256": "da34ef9029f6849d6026201d49127d054ee6ac4b979c82210315f5721964a96f",
+        "size": 13734,
+        "token": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Test-FailWarnings-0.008.tar.gz",
+        "wanted": "Test-FailWarnings-0.008.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.008-1",
+    "gost12": "406519b82bd73809d3b28a5bd9a442277dc9620a24ec46e173c3561ba16ccaad",
+    "license": "Apache-2.0",
+    "name_tag": "perl-Test-FailWarnings",
+    "preprocessed_sha256": "23abb625ab2e95234007ab538e53bc1e6d63be4348ed76817307238806cff134",
+    "release": "1",
+    "sha256": "180b160b4c68f1ff30cf7e53ac201d63c539c3b7f9e04712eb59f8225dad9b71",
+    "summary": "Add test failures if warnings are caught",
+    "url": "https://metacpan.org/release/Test-FailWarnings",
+    "version": "0.008"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-FailWarnings-0.008.tar.gz",
+      "gost12": "2c963c6599e0fc6dd48a9572b81cb45942312440a177bc59017705bc5530d874",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-FailWarnings-0.008.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Test-FailWarnings-0.008.tar.gz",
+      "sha256": "da34ef9029f6849d6026201d49127d054ee6ac4b979c82210315f5721964a96f",
+      "size": 13734,
+      "token": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Test-FailWarnings-0.008.tar.gz",
+      "wanted": "Test-FailWarnings-0.008.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-FailWarnings",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.008-1",
+    "name": "perl-Test-FailWarnings",
+    "release": "1",
+    "version": "0.008"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-FailWarnings.spec",
+    "gost12": "406519b82bd73809d3b28a5bd9a442277dc9620a24ec46e173c3561ba16ccaad",
+    "preprocessed_sha256": "23abb625ab2e95234007ab538e53bc1e6d63be4348ed76817307238806cff134",
+    "sha256": "180b160b4c68f1ff30cf7e53ac201d63c539c3b7f9e04712eb59f8225dad9b71"
+  }
+}
